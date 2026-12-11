@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>quiz4prog · Εισαγωγή στον Προγραμματισμό</title>
+<meta name="claude:search" content="Study site with multiple-choice quizzes for an introductory C programming course, one per lecture plus practice exams and a random mixed quiz. Users create a local profile, take quizzes with explanations, browse a bank of coding interview problems with hints and solutions, and see their history with a progress chart. Dark themed quiz app, like a flashcard or exam-prep trainer.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <a href="#/" class="brand"><span class="brand-mark">&gt;_</span> quiz4prog</a>
   <span class="top-sub">Εισαγωγή στον Προγραμματισμό · DIT ΕΚΠΑ</span>
-  <nav class="nav">
-    <a href="#/" data-nav="home">Quiz</a>
-    <a href="#/bank" data-nav="bank">Τράπεζα Θεμάτων</a>
-  </nav>
+  <nav class="nav" id="nav"></nav>
 </header>
 <main id="app" aria-live="polite"></main>
 <footer class="foot">Ερωτήσεις βασισμένες στις διαλέξεις 0–19, στις Σημειώσεις και στα θέματα 2026. Πρόσθεσε δικές σου στον φάκελο <code>bank/</code>.</footer>
 <script src="questions.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
