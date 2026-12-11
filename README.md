@@ -1,6 +1,10 @@
 # quiz4prog
 
-Quiz πολλαπλής επιλογής για το μάθημα **Εισαγωγή στον Προγραμματισμό** (ΔΙΤ ΕΚΠΑ), βασισμένα στις διαλέξεις 0–19.
+Quiz πολλαπλής επιλογής για το μάθημα **Εισαγωγή στον Προγραμματισμό** (DIT ΕΚΠΑ), βασισμένα στις διαλέξεις 0–19.
+
+### ▶ [Άνοιξε το quiz στον browser](https://kosxan08-lab.github.io/quiz4prog/)
+
+`https://kosxan08-lab.github.io/quiz4prog/` · [Τράπεζα Θεμάτων](https://kosxan08-lab.github.io/quiz4prog/#/bank)
 
 - Ένα quiz για κάθε διάλεξη (ερωτήσεις και επιλογές ανακατεύονται κάθε φορά)
 - 3 διαγωνίσματα προσομοίωσης στο ύφος των θεμάτων Ιανουαρίου/Σεπτεμβρίου 2026 και των Σημειώσεων
@@ -12,17 +16,18 @@ Quiz πολλαπλής επιλογής για το μάθημα **Εισαγω
 
 ## Πώς το τρέχω
 
-Είναι στατική σελίδα χωρίς εξαρτήσεις: άνοιξε το `index.html` στον browser.
+Online: **https://kosxan08-lab.github.io/quiz4prog/** (GitHub Pages, ενημερώνεται σε ~1 λεπτό μετά από κάθε `git push`).
 
-Για GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
-(Σε **private** repo το GitHub Pages θέλει GitHub Pro. Με το Student Developer Pack το έχεις δωρεάν.)
+Τοπικά: είναι στατική σελίδα χωρίς εξαρτήσεις, οπότε αρκεί να ανοίξεις το `index.html` στον browser.
+
+Ρύθμιση GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
 
 ## Δομή
 
 ```
 index.html      η σελίδα
 app.js          η λογική του quiz
-style.css       εμφάνιση (light/dark αυτόματα)
+style.css       εμφάνιση (σκοτεινό θέμα)
 questions.js    ΠΑΡΑΓΕΤΑΙ από το bank/ (μην το αλλάζεις με το χέρι)
 bank/lecNN.md   οι ερωτήσεις κάθε διάλεξης
 bank/exams/     τα διαγωνίσματα προσομοίωσης (ίδια μορφή, header π.χ. `# Δ4 | Τίτλος`)
